@@ -1,0 +1,16 @@
+-- Comment "d" --
+package testdata
+
+// d is a constant.
+const (
+	d = 4 // want `Constant "d"`
+	c = 3 // want `Constant "c"`
+)
+-- Comment "c" --
+package testdata
+
+// c is a constant.
+const (
+	d = 4 // want `Constant "d"`
+	c = 3 // want `Constant "c"`
+)

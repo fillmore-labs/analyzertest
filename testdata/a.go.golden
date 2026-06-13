@@ -1,0 +1,8 @@
+package testdata
+
+// b is a constant.
+// a is a constant.
+const (
+	b = 2 // want `Constant "b"`
+	a = 1 // want `Constant "a"`
+)
